@@ -1,5 +1,7 @@
 # MetService UI Test Automation
 
+![Playwright Tests](https://github.com/Forgotten-M/MetService-Playwright/actions/workflows/playwright.yml/badge.svg)
+
 Playwright + TypeScript UI test suite for [MetService](https://www.metservice.com/) — New Zealand's official weather service.
 
 ## Overview
@@ -19,6 +21,7 @@ Tests are run **one at a time** (`workers: 1`) to avoid unnecessary load on the 
 - **TypeScript**
 - **Page Object Model** — page objects in `pages/`, tests in `tests/`
 - **Test data** — locations kept in `data/locations.ts`
+- **GitHub Actions**
 
 ## Project Structure
 
@@ -53,6 +56,7 @@ MetService/
 - **Representative subsets** — the goal is to demonstrate testing logic and patterns rather than exhaustively cover every tab and section.
 - **Stable locators** — prefer `getByRole`, `getByTestId`, `getByText` over CSS selectors.
 - **Waiting** — assertions rely on Playwright's auto-waiting and `expect.poll` where animations are involved.
+- **CI on demand** — GitHub Actions workflow is triggered manually (`workflow_dispatch`) to avoid unnecessary load on the external site.
 
 ## Getting Started
 
